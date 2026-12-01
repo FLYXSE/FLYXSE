@@ -1,6 +1,6 @@
 {
- "key": "9f5fdfe4",
- "stars": 0,
+ "key": "1659241f",
+ "stars": 1,
  "contributions": 248,
  "repos": 11,
  "followers": 3,
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
@@ -134,7 +138,7 @@
    "url": "https://github.com/FLYXSE/gdz-9-klass",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "JavaScript",
    "topics": []
   },
