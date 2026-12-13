@@ -1,13 +1,17 @@
 {
- "key": "2146c756",
+ "key": "e20d03a",
  "stars": 2,
- "contributions": 251,
+ "contributions": 253,
  "repos": 13,
  "followers": 3,
  "languages": [
   [
    "Swift",
    806714
+  ],
+  [
+   "Python",
+   172264
   ],
   [
    "JavaScript",
@@ -22,52 +26,11 @@
    110319
   ],
   [
-   "Python",
-   78798
-  ],
-  [
    "Starlark",
    2159
   ]
  ],
  "days": [
-  [
-   {
-    "c": 6,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 13,
@@ -132,15 +95,28 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 11,
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -168,13 +144,22 @@
    "topics": []
   },
   {
-   "name": "Schools.by-Fork",
-   "url": "https://github.com/FLYXSE/Schools.by-Fork",
-   "text": "",
+   "name": "crimson-eye",
+   "url": "https://github.com/FLYXSE/crimson-eye",
+   "text": "Eye - Crimson: готический 3D ASCII-глаз на pygame + numpy. Оригинал (Windows) — @Oxuonzeyna, Linux-порт — FLYXSE",
    "fork": false,
    "stars": 0,
-   "language": null,
-   "topics": []
+   "language": "Python",
+   "topics": [
+    "ascii-art",
+    "ascii-graphics",
+    "computer-graphics",
+    "generative-art",
+    "linux",
+    "pygame",
+    "python",
+    "windows"
+   ]
   },
   {
    "name": "boCut_linyx",
